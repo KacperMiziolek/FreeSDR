@@ -1,0 +1,12 @@
+.agents/
+.idea/
+latex/
+Final_latex.zip
+final_final_latex.zip
+Sieci przełączane - AWS/
+*.wav
+*.sdriq
+imgui.ini
+build/
+build_*/
+cmake-build-*/
